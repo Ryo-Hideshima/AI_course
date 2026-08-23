@@ -11,7 +11,7 @@ public class WebConfig implements WebMvcConfigurer {
   public void addCorsMappings(CorsRegistry registry) {
     registry
         .addMapping("/api/**")
-        .allowedOrigins("http://localhost:5173")
+        .allowedOrigins("http://localhost:5173", "http://35.76.125.25")
         .allowedMethods("GET", "POST", "PUT", "DELETE");
   }
 }
